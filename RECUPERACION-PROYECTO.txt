@@ -1,0 +1,14 @@
+RED GALLO - NOTAS DE RECUPERACION
+
+Cambios realizados en esta copia:
+- Se corrigieron las cuatro rutas API que contenian por error la configuracion de next.config.ts.
+- Cada ruta ahora exporta metodos HTTP validos para que Next.js pueda validar la estructura.
+- Las rutas devuelven HTTP 501 (Not Implemented) intencionalmente: el ZIP recibido no contenia las implementaciones originales de Supabase y no se inventaron operaciones que pudieran modificar datos.
+- Se conserva next.config.ts en la raiz.
+- Se conserva calendar.tsx en app/qwsadf568ghio0pkjhb/algorithms/components/[casinoId]/, junto a page.tsx.
+
+IMPORTANTE:
+Esta copia es una reparacion estructural para avanzar con el build, NO una restauracion funcional completa de las cuatro APIs.
+Antes de usar estas rutas en produccion, hay que reconstruir sus operaciones originales de Supabase.
+
+Por seguridad, el ZIP entregable omite .env.local y .git. Conserva tu .env.local localmente y no compartas sus secretos.
